@@ -67,7 +67,7 @@
     </div>
 
     <div class="explore-card">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Gom_Kora.jpg/800px-Gom_Kora.jpg"
+      <img src="images/GomphuKora.jpeg"
            alt="Gomphu Kora temple" loading="lazy">
       <div class="explore-card-body">
         <span class="explore-tag">Sacred</span>
@@ -77,7 +77,7 @@
     </div>
 
     <div class="explore-card">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Merak_2016.jpg/800px-Merak_2016.jpg"
+      <img src="images/MerakBrokpa.jpeg"
            alt="Merak Brokpa village" loading="lazy">
       <div class="explore-card-body">
         <span class="explore-tag">Community</span>
@@ -87,7 +87,7 @@
     </div>
 
     <div class="explore-card">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Bhutan_weaving.jpg/800px-Bhutan_weaving.jpg"
+      <img src="images/Radi.jpeg"
            alt="Traditional Bhutanese weaving" loading="lazy">
       <div class="explore-card-body">
         <span class="explore-tag">Craft</span>
@@ -97,7 +97,7 @@
     </div>
 
     <div class="explore-card">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Rangjung_Woesel_Choeling_Monastery.jpg/800px-Rangjung_Woesel_Choeling_Monastery.jpg"
+      <img src="images/RangjungMonastery.jpeg"
            alt="Rangjung Monastery" loading="lazy">
       <div class="explore-card-body">
         <span class="explore-tag">Spiritual</span>
